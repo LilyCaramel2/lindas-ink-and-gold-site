@@ -10,6 +10,8 @@ Read this file before changing any file in this repository. It is the source of 
 4. Keep changes small and inspectable. Use plain Git commits with an accurate, short message. Do not rewrite published branch history unless Lily Godden asks for it.
 5. Never commit credentials, access tokens, customer information or private contact-form submissions.
 
+Before starting work, read the latest entry in `docs/AGENT-LOG.md` and comment on GitHub issue #2 with the starting commit, intended scope, branch and validation plan. Before pausing or leaving, append a dated handoff entry to `docs/AGENT-LOG.md` and comment on issue #2 with completed work, validation, unresolved risks, approval gate and the exact next action. Use issue #3 for changes to repository documentation and skills.
+
 ## 2. Technology and editing rules
 
 The site is deliberately simple: **HTML5, one shared CSS file, vanilla JavaScript and static assets**. Do not introduce React, Next.js, a build step, a package manager or a new framework.
@@ -86,3 +88,5 @@ Read these documents before a related task:
 | Which agent skills and workflows apply | `docs/WORKFLOW-SKILLS.md` |
 | Static site maintenance | `skills/gold-wanted-static-maintenance/SKILL.md` |
 | Content, local SEO and language changes | `skills/gold-wanted-content-localisation/SKILL.md` |
+| Agent start, progress and handoff | `skills/gold-wanted-agent-handoff/SKILL.md` |
+| Chronological work record | `docs/AGENT-LOG.md` |
