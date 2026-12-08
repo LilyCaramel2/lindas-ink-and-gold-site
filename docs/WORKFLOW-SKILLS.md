@@ -1,6 +1,6 @@
 # Gold Wanted workflow and skills inventory
 
-This document records the agent skills and operating workflows used during the Gold Wanted refocus. It gives future agents a short route to the relevant guidance without exposing credentials or internal configuration.
+This document records the agent skills and operating workflows used during Gold Wanted work. It gives future agents a short route to the relevant guidance without exposing credentials or internal configuration.
 
 ## Skills used during the refocus
 
@@ -24,7 +24,8 @@ The following skills are stored in this repository so an agent working from the 
 | `skills/caramel-local-business-site-delivery/SKILL.md` | The full Caramel Digital Studio workflow: brand-and-asset intake before code, client brief, component map, content, local SEO, reviewed languages, accessibility, compliance, distribution, review and explicit approval. |
 | `skills/gold-wanted-static-maintenance/SKILL.md` | Safe static-site changes, protected assets, appearance control, consent testing and the branch/approval gate. |
 | `skills/gold-wanted-content-localisation/SKILL.md` | Local content, approved business language, on-page SEO, social repurposing and reviewed English/Afrikaans maintenance. |
+| `skills/gold-wanted-agent-handoff/SKILL.md` | Durable start, progress, validation and handoff protocol using GitHub issue #2 and `docs/AGENT-LOG.md`. |
 
 ## Skill-selection sequence
 
-Start with `AGENTS.md`. Then select the narrowest relevant repository skill. Read the asset register before changing an image, logo, favicon or audio link. Use platform skills only when the task needs their specialised capability, and retain the production approval gate in all cases.
+Start with `AGENTS.md`, then read `docs/CARAMEL-DIGITAL-STUDIO-RULES.md` and the latest `docs/AGENT-LOG.md` entry. Comment on GitHub issue #2 before work begins. Select the narrowest relevant repository skill. Read the asset register before changing an image, logo, favicon or audio link. Use platform skills only when the task needs its specialised capability, and retain the production approval gate in all cases. Append a dated handoff entry and comment on issue #2 before leaving.
