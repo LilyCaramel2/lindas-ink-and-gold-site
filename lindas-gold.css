@@ -1093,3 +1093,43 @@ label { display: block; margin-bottom: .35rem; color: var(--silver-muted); font-
   .studio-credit { order: 2; }
   .footer-bottom > span:last-child { order: 3; }
 }
+
+
+/* Design intent: let the service proposition lead. Keep editorial and product imagery in content sections, while hero areas use calm colour fields in both appearances. */
+.hero {
+  background-image: none !important;
+  background-color: var(--ink-900);
+}
+
+.hero--home .hero-content {
+  width: min(760px, 100%);
+  margin-left: 0;
+}
+
+/* Design intent: use a lighter display weight on the navy stage so large headings feel refined without losing hierarchy. */
+:root:not([data-theme="light"]) h1,
+:root:not([data-theme="light"]) h2,
+:root:not([data-theme="light"]) h3,
+:root:not([data-theme="light"]) h4 { font-weight: 500; }
+
+:root[data-theme="light"] .hero {
+  background-image: none !important;
+  background: linear-gradient(135deg, #f4efe4 0%, #f0e5c7 58%, #edf2f4 100%);
+}
+
+:root[data-theme="light"] .hero--home h1,
+:root[data-theme="light"] .hero--home .eyebrow,
+:root[data-theme="light"] .hero--home .hero-content > p:not(.eyebrow),
+:root[data-theme="light"] .hero--home .hero-trust { text-shadow: none; }
+
+/* Design intent: convert paper editorial sections to deliberate navy anchors in dark mode, avoiding pale islands between dark sections. */
+:root:not([data-theme="light"]) .section--paper {
+  background: var(--ink-900);
+  color: var(--silver-muted);
+  border-block: 1px solid var(--line);
+}
+
+:root:not([data-theme="light"]) .section--paper h2,
+:root:not([data-theme="light"]) .section--paper h3 { color: var(--silver); }
+
+:root:not([data-theme="light"]) .section--paper p { color: var(--silver-muted); }
