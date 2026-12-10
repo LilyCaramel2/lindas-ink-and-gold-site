@@ -35,6 +35,10 @@ English is the default. Use the approved Afrikaans routes only for complete revi
 
 Do not publish isiXhosa, isiZulu or Sesotho copy or audio until an independent native-speaker review is complete. Do not translate from memory when the approved source copy differs.
 
+## Use the bilingual Journal template
+
+For a new guide, read `docs/GOLD-WANTED-BILINGUAL-JOURNAL-TEMPLATE.md` before writing or editing the English or Afrikaans route. Keep paired routes, metadata, `hreflang`, matching images, language-consistent internal links and the next-action CTA aligned. Use GitHub issue #6 for the SEO-agent keyword, Journal and backlink handoff; keep research and outreach separate from site implementation.
+
 ## Finish the change
 
 Update affected route links, sitemap and `hreflang`. Check the English and Afrikaans destination pages. Commit to a review branch and wait for Lily’s explicit production approval, unless Lily has explicitly assigned a different authority.
