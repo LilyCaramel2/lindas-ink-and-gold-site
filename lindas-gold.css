@@ -678,7 +678,8 @@ label { display: block; margin-bottom: .35rem; color: var(--silver-muted); font-
 .audio-guides-link { grid-area: audio; }
 .appearance-toggle { grid-area: appearance; }
 .mobile-nav-toggle { display: none; }
-.main-nav__mobile-audio { display: none; }
+.main-nav__mobile-audio,
+.main-nav__mobile-language { display: none; }
 
 :root[data-theme="light"] .site-header {
   border-bottom-color: rgba(25,45,68,.16);
@@ -1203,4 +1204,21 @@ label { display: block; margin-bottom: .35rem; color: var(--silver-muted); font-
   /* WhatsApp is the primary conversion action: keep it visible and recognisable. */
   .whatsapp-float { right: max(.7rem, env(safe-area-inset-right)); bottom: max(.7rem, env(safe-area-inset-bottom)); min-width: 126px; padding: .7rem .82rem; }
   .whatsapp-float__mark { font-family: "Cormorant Garamond", Georgia, serif; font-size: 1.25rem; font-weight: 700; transform: none; }
+}
+
+
+/* Desktop header utility balance: give longer Afrikaans labels room without shrinking the brand or contact CTA. */
+@media (min-width: 1200px) {
+  .nav-bar {
+    grid-template-columns: minmax(205px, .9fr) minmax(0, 1fr) auto auto auto;
+    column-gap: .72rem;
+  }
+  .main-nav { gap: clamp(.28rem, .65vw, .58rem); }
+  .nav-link { font-size: .57rem; letter-spacing: .055em; }
+  .language-menu summary,
+  .audio-guides-link,
+  .appearance-toggle { font-size: .55rem; letter-spacing: .045em; }
+  .language-menu summary { min-height: 38px; padding-inline: .52rem; }
+  .audio-guides-link,
+  .appearance-toggle { white-space: nowrap; }
 }
