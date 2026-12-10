@@ -39,7 +39,6 @@
     if (!header || !nav || document.querySelector('[data-mobile-nav-toggle]')) return;
 
     var isAfrikaans = root.lang === 'af';
-    var menuText = isAfrikaans ? 'Kieslys' : 'Menu';
     var openLabel = isAfrikaans ? 'Maak navigasie oop' : 'Open navigation';
     var closeLabel = isAfrikaans ? 'Maak navigasie toe' : 'Close navigation';
     var button = document.createElement('button');
@@ -49,7 +48,7 @@
     button.setAttribute('aria-controls', 'primary-mobile-menu');
     button.setAttribute('aria-expanded', 'false');
     button.setAttribute('aria-label', openLabel);
-    button.innerHTML = '<span aria-hidden="true" class="mobile-nav-toggle__mark">☰</span><span>' + menuText + '</span>';
+    button.innerHTML = '<span aria-hidden="true" class="mobile-nav-toggle__mark">☰</span>';
     nav.id = 'primary-mobile-menu';
     nav.parentNode.insertBefore(button, nav);
 
@@ -61,6 +60,13 @@
       mobileAudio.innerHTML = isAfrikaans ? 'Klankgidse' : 'Audio guides';
       nav.appendChild(mobileAudio);
     }
+
+    var languageLink = document.createElement('a');
+    languageLink.className = 'main-nav__mobile-language';
+    languageLink.href = isAfrikaans ? '../index.html' : 'af/index.html';
+    languageLink.lang = isAfrikaans ? 'en' : 'af';
+    languageLink.textContent = isAfrikaans ? 'English' : 'Afrikaans';
+    nav.appendChild(languageLink);
 
     var media = window.matchMedia('(max-width: 800px)');
     function setOpen(open) {

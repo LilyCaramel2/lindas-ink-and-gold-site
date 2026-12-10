@@ -1093,3 +1093,114 @@ label { display: block; margin-bottom: .35rem; color: var(--silver-muted); font-
   .studio-credit { order: 2; }
   .footer-bottom > span:last-child { order: 3; }
 }
+
+
+/* Design intent: let the service proposition lead. Keep editorial and product imagery in content sections, while hero areas use calm colour fields in both appearances. */
+.hero {
+  background-image: none !important;
+  background-color: var(--ink-900);
+}
+
+.hero--home .hero-content {
+  width: min(760px, 100%);
+  margin-left: 0;
+}
+
+/* Design intent: use a lighter display weight on the navy stage so large headings feel refined without losing hierarchy. */
+:root:not([data-theme="light"]) h1,
+:root:not([data-theme="light"]) h2,
+:root:not([data-theme="light"]) h3,
+:root:not([data-theme="light"]) h4 { font-weight: 500; }
+
+:root[data-theme="light"] .hero {
+  background-image: none !important;
+  background: linear-gradient(135deg, #f4efe4 0%, #f0e5c7 58%, #edf2f4 100%);
+}
+
+:root[data-theme="light"] .hero--home h1,
+:root[data-theme="light"] .hero--home .eyebrow,
+:root[data-theme="light"] .hero--home .hero-content > p:not(.eyebrow),
+:root[data-theme="light"] .hero--home .hero-trust { text-shadow: none; }
+
+/* Design intent: convert paper editorial sections to deliberate navy anchors in dark mode, avoiding pale islands between dark sections. */
+:root:not([data-theme="light"]) .section--paper {
+  background: var(--ink-900);
+  color: var(--silver-muted);
+  border-block: 1px solid var(--line);
+}
+
+:root:not([data-theme="light"]) .section--paper h2,
+:root:not([data-theme="light"]) .section--paper h3 { color: var(--silver); }
+
+:root:not([data-theme="light"]) .section--paper p { color: var(--silver-muted); }
+
+/* Mobile navigation: one compact menu, quiet text links and no competing utility rows. */
+@media (max-width: 800px) {
+  .nav-bar {
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    grid-template-areas: "brand menu appearance" "nav nav nav";
+    align-items: center;
+    min-height: 64px;
+    padding-block: .55rem;
+  }
+  .brand-lockup--artwork { width: min(245px, 72vw); }
+  .mobile-nav-toggle {
+    grid-area: menu;
+    width: 2.7rem;
+    min-height: 2.7rem;
+    justify-content: center;
+    padding: 0;
+    border: 0;
+    background: transparent;
+  }
+  .mobile-nav-toggle__mark { font-size: 1.15rem; }
+  .mobile-nav-toggle:hover, .mobile-nav-toggle:focus-visible { background: transparent; }
+  .appearance-toggle {
+    grid-area: appearance;
+    width: 2.7rem;
+    min-height: 2.7rem;
+    justify-content: center;
+    padding: 0;
+    border: 0;
+    background: transparent;
+  }
+  .appearance-toggle [data-appearance-label] { display: none; }
+  .appearance-toggle__mark { font-size: 1.05rem; }
+  .language-switcher { display: none; }
+  .audio-guides-link { display: none; }
+  .main-nav {
+    grid-area: nav;
+    padding: .3rem 0 .45rem;
+    border-block: 1px solid rgba(238,241,246,.14);
+  }
+  .main-nav .nav-link,
+  .main-nav__mobile-audio,
+  .main-nav__mobile-language {
+    min-height: 40px;
+    padding: .58rem 0;
+    border-bottom: 1px solid rgba(238,241,246,.1);
+    color: var(--silver-muted);
+    font-size: .68rem;
+    font-weight: 700;
+    letter-spacing: .045em;
+    text-transform: none;
+  }
+  .main-nav .nav-link:last-of-type { border-bottom: 1px solid rgba(238,241,246,.1); }
+  .main-nav__mobile-audio,
+  .main-nav__mobile-language { display: flex; color: var(--gold); }
+  .main-nav__mobile-language { border-bottom: 0; }
+  :root[data-theme="light"] .main-nav { border-block-color: rgba(25,45,68,.16); }
+  :root[data-theme="light"] .main-nav .nav-link,
+  :root[data-theme="light"] .main-nav__mobile-audio,
+  :root[data-theme="light"] .main-nav__mobile-language { border-bottom-color: rgba(25,45,68,.12); color: #192d44; }
+  :root[data-theme="light"] .main-nav__mobile-audio,
+  :root[data-theme="light"] .main-nav__mobile-language { color: #73551f; }
+}
+
+@media (max-width: 480px) {
+  .nav-bar { grid-template-columns: minmax(0, 1fr) auto auto; grid-template-areas: "brand menu appearance" "nav nav nav"; }
+  .appearance-toggle { justify-self: end; }
+  /* WhatsApp is the primary conversion action: keep it visible and recognisable. */
+  .whatsapp-float { right: max(.7rem, env(safe-area-inset-right)); bottom: max(.7rem, env(safe-area-inset-bottom)); min-width: 126px; padding: .7rem .82rem; }
+  .whatsapp-float__mark { font-family: "Cormorant Garamond", Georgia, serif; font-size: 1.25rem; font-weight: 700; transform: none; }
+}
